@@ -107,5 +107,7 @@ súbelas a tu cuenta y cambia `ids.json`. Proyecto independiente, sin relación 
 
 ## Video
 
-<!-- VIDEO: en el editor de GitHub borra las dos líneas de abajo y arrastra aquí media/glaciar.mp4 para que se reproduzca en la página -->
-[![Ver el video del dragón Glaciar](media/glaciar.gif)](media/glaciar.mp4)
+
+
+https://github.com/user-attachments/assets/eee18413-4e18-4985-967f-9897e7361fa2
+
